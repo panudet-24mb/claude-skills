@@ -1,6 +1,6 @@
 # claude-skills
 
-Backup of the agent skills installed on my machine (131 skills, snapshot 2026-12-09).
+Backup of the agent skills installed on my machine (156 skills, snapshot 2026-12-09).
 
 Sources merged into `skills/`:
 
@@ -16,9 +16,20 @@ Most of these are third-party skills and remain under their original authors' li
 cp -R skills/* ~/.claude/skills/
 ```
 
+## Third-party sources
+
+| Skills | Source | License |
+|---|---|---|
+| `open-code-review`, `open-code-review-delegate` (need the `ocr` CLI: `npm i -g @alibaba-group/open-code-review`) | alibaba/open-code-review @ 9bfa726 | Apache-2.0 |
+| `agentic-actions-auditor`, `audit-context-building`, `c-review`, `codeql`, `constant-time-analysis`, `cvss-scoring`, `patching-bugs`, `post-patch-validation`, `rust-review`, `semgrep-rule-creator`, `semgrep-rule-variant-creator`, `spec-to-code-compliance`, `supply-chain-risk-auditor`, `vulnerability-triage-brocards`, `zeroize-audit` | trailofbits/skills @ 149d7b2 | CC BY-SA 4.0 |
+| `sentry-security-review` (upstream name `security-review`, renamed to avoid the Claude Code built-in), `gha-security-review`, `django-access-review`, `secret-serialization`, `security-model`, `skill-scanner`, `find-bugs` | getsentry/skills @ a582c51 | Apache-2.0 |
+| `security-audit` | cloudflare/security-audit-skill @ c1c8a8c | MIT |
+
 ## Skills
 
+- .system
 - afk
+- agentic-actions-auditor
 - amc-run-auto-calibration
 - animate
 - animate-expo
@@ -29,6 +40,7 @@ cp -R skills/* ~/.claude/skills/
 - ask-emil
 - ask-matt
 - ask-sonner
+- audit-context-building
 - banner-design
 - better-accessibility
 - better-colors
@@ -41,10 +53,14 @@ cp -R skills/* ~/.claude/skills/
 - break
 - break-ui
 - build-design
+- c-review
 - choreograph
 - claude-handoff
 - code-review
 - codebase-design
+- codeql
+- constant-time-analysis
+- cvss-scoring
 - deepstream-audit-config
 - deepstream-build-compute-stack
 - deepstream-dev
@@ -63,10 +79,12 @@ cp -R skills/* ~/.claude/skills/
 - design-taste-frontend
 - diagnosing-bugs
 - differential-review
+- django-access-review
 - domain-modeling
 - emil-design-eng
 - explain-interface
 - find-animation-opportunities
+- find-bugs
 - find-skills
 - fix-layout-shift
 - flutter-m3-expressive
@@ -75,6 +93,7 @@ cp -R skills/* ~/.claude/skills/
 - game-engine
 - generate2dsprite
 - gestures
+- gha-security-review
 - git-guardrails-claude-code
 - golang-security
 - grill-me
@@ -100,8 +119,12 @@ cp -R skills/* ~/.claude/skills/
 - mobile-native
 - oil-ui
 - omc-reference
+- open-code-review
+- open-code-review-delegate
 - owasp-security
+- patching-bugs
 - pick-ui-library
+- post-patch-validation
 - prototype
 - remove-animations
 - research
@@ -111,17 +134,27 @@ cp -R skills/* ~/.claude/skills/
 - rtvi-cv-customize-model
 - rtvi-cv-scaffold-vss-service
 - rtvi-vlm-customize-model
+- rust-review
 - sarif-parsing
 - scaffold-exercises
 - scrutinize
+- secret-serialization
+- security-audit
+- security-model
 - semgrep
+- semgrep-rule-creator
+- semgrep-rule-variant-creator
+- sentry-security-review
 - setup-matt-pocock-skills
 - setup-pre-commit
 - setup-ts-deep-modules
 - sharp-edges
+- skill-scanner
 - slides
+- spec-to-code-compliance
 - stageshow
 - state-machine
+- supply-chain-risk-auditor
 - synced
 - tdd
 - teach
@@ -139,6 +172,7 @@ cp -R skills/* ~/.claude/skills/
 - ui-ux-pro-max
 - variant
 - variant-analysis
+- vulnerability-triage-brocards
 - wait-what
 - wayfinder
 - web-design-guidelines
@@ -148,3 +182,4 @@ cp -R skills/* ~/.claude/skills/
 - writing-for-agents
 - writing-fragments
 - writing-shape
+- zeroize-audit
